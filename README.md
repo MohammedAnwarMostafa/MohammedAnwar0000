@@ -1,28 +1,47 @@
 <h1 align="center">Hi, I'm Mohammed Anwar 👋</h1>
 
 <p align="center">
-  <strong>Junior .NET Backend Developer</strong><br />
-  Building a strong foundation in C#, ASP.NET Core, and RESTful web APIs.
+  <strong>Junior Backend .NET Developer</strong><br />
+  Specializing in C#, ASP.NET Core, RESTful Web APIs, and Relational Database Design.
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-anwar-13045b43a" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mohammedanwar62005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
 
 ## About Me
 
-I'm a backend developer focused on designing and building maintainable web applications with the .NET ecosystem. I value clear code, sound software design, and practical problem-solving.
+I'm a Computer Science-oriented graduate from the Faculty of Science, Al-Azhar University, focused on backend development using **C#** and **ASP.NET Core**. I enjoy designing relational databases, building RESTful Web APIs and MVC applications, and writing clean, secure, maintainable, and scalable code.
 
-## Technical Focus
+## Technical Stack & Engineering Practices
 
 - **Languages:** C#
-- **Backend:** ASP.NET Core, RESTful Web APIs, ASP.NET Core MVC
-- **Data:** Entity Framework Core, SQL Server, LINQ
-- **Identity & Security:** ASP.NET Core Identity, JWT authentication and authorization
-- **Engineering:** Object-oriented programming, SOLID principles, dependency injection, three-tier architecture, and clean code
+- **Backend Development:** ASP.NET Core Web API, ASP.NET Core MVC, RESTful API Design
+- **Database & Data Access:** Microsoft SQL Server, Entity Framework Core, LINQ, Code First & Migrations
+- **Authentication & Security:** ASP.NET Core Identity, JWT Authentication & Authorization, Rate Limiting, Secure File Validation
+- **Architecture & Principles:** Object-Oriented Programming (OOP), SOLID Principles, Dependency Injection, 3-Tier Architecture, Repository & Unit of Work Patterns, DTOs & ViewModels
+- **Tools:** Visual Studio, SQL Server Management Studio (SSMS), Git
 
-## What I’m Working Toward
+## Featured Project
 
-- Strengthening my .NET backend development skills
-- Building secure, maintainable applications with clear separation of concerns
-- Applying reliable API, data-access, and software-design practices
+### [Mawthooq](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME) – Product Registration & QR Verification Platform
+A product registration and verification platform enabling companies to register products and customers to verify authenticity via QR codes.
+- **Tech Stack:** C#, ASP.NET Core MVC, .NET 10, Entity Framework Core, SQL Server, ASP.NET Core Identity, QRCoder
+- **Highlights:** QR code generation, HMAC-SHA256 verification tokens, scan activity logging, rate-limited public endpoints, and secure file upload validation.
+
+## Current Focus
+
+- Deepening expertise in scalable .NET backend architectures and design patterns.
+- Building practical, security-conscious web applications with clean separation of concerns.
+- Continuously solving real-world problems and refining software engineering best practices.
 
 ## Connect
 
-Explore my repositories here on GitHub to see my work and learning progress.
+Feel free to explore my repositories below or reach out via [LinkedIn](https://www.linkedin.com/in/mohammed-anwar-13045b43a) or [Email](mailto:mohammedanwar62005@gmail.com) for opportunities and collaboration!
